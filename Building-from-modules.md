@@ -19,5 +19,27 @@ STM32F103C8: Connect pin PB7 to SDA and pin PB8 to the SCL connector of the modu
 Change Config.h to enable the Vario and accelerometer
 
 ### Second Vario
+A second pressure sensor will provide exstra stable readings. For this, you can use the GY-63 module. To prevent conflict with the I2C address, connect the CSB connector to VCC.
 
+The module connects to the I2C bus of the MCU.
+Teensy LC: Connect pin 18 to SDA and pin 19 to the SCL connector of the module.
+STM32F103C8: Connect pin PB7 to SDA and pin PB8 to the SCL connector of the module.
+
+### Humidity Sensor
+The DHT 11 is a good option here. DHT 22 support will be implemented in the future.
+
+Connecting the DHT signal output:
+Teensy LC: pin 17
+STM32F103C8: pin PB1
+
+to be continued...
+## Piezo Buzzer
+
+## Bluetooth
+
+HC-05 (GW-040)
+
+## Wifi
+ESP8266 
+ 
  
